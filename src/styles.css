@@ -1,0 +1,140 @@
+/* CSS Reset */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video, button {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+    box-sizing: border-box;
+}
+button {
+    all:unset;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Darker+Grotesque:wght@300..900&family=Great+Vibes&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* HEX Codes:
+Cursive text & lines - #E5A93B
+Title - #1C1917
+Footer - #F0E2C1
+*/
+
+/* Fonts:
+Title text: font-family: "Cardo", serif;
+Main text: font-family: "Darker Grotesque", sans-serif;
+Cursive: font-family: "Great Vibes", cursive;
+ */
+
+
+
+
+* {
+    outline: solid 2px red;
+}
+
+/* Main styling */
+
+body {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    height: 100vh;
+    font-family: "Darker Grotesque", sans-serif;
+    font-size: 24px;
+    background-image: url(./images/restaurant-background.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    color: #F0E2C1;
+    border-bottom: solid 3px #E5A93B;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    gap: 100px;
+}
+nav > button {
+    border-bottom: solid 2px #e5aa3b00;
+    transition: 300ms;
+}
+nav > button:hover {
+    transform: translateY(-2px);
+    border-bottom: solid 2px #E5A93B;
+}
+
+#content {
+    display: flex;
+    padding: 30px;
+}
+
+
+
+h3 {
+    font-family: "Darker Grotesque", sans-serif;
+}
+
+
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+
+    margin: auto 0;
+    font-family: "Cardo", serif;
+    font-size: 22px;
+    color: #F0E2C1;
+    border-top: solid 3px #E5A93B;
+
+}
+
+/* Titles styling */
+
+#title1 {
+    font-size: 50px;
+    color: #1C1917;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+}
+#title2 {
+    font-size: 62px;
+    color: #E5A93B;
+    font-family: "Great Vibes", cursive;
+}
+
+
+
+/* Other styling */
+a {
+    text-decoration: none;
+    color: #E5A93B;
+}
+
+button {
+    font-family: "Cardo", serif;
+    font-size: 28px;
+}
+
+#content > button {
+    background-color: #F0E2C1;
+}
